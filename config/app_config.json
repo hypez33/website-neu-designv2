@@ -1,0 +1,9 @@
+{
+    "base_url": "https://azkiener.de",
+    "unsub_secret": "1f3328bb048681760cf9ab2a",
+    "unsub_json_path": "htdocs/storage/unsubscribed.json",
+    "unsub_mailto": "info@azkiener.de",
+    "sender_name": "Autozentrum Kiener",
+    "sender_mail": "info@azkiener.de",
+    "api_sig_ttl_seconds": 300
+}

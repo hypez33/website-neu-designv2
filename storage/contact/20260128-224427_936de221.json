@@ -1,0 +1,16 @@
+{
+    "name": "Sandra Vehrenkamp",
+    "email": "Sandra.vehrenkamp@gmail.com",
+    "phone": "+4915568630537",
+    "message": "Anfrage zu Fahrzeug: SEAT Leon ST\nGuten Tag ,\n ist das Auto noch verfügbar ?\n\nLiebe Grüße Sandra Vehrenkamp",
+    "subject": "fahrzeug",
+    "privacy_accepted": true,
+    "vehicle_id": "432702078",
+    "timestamp": "2026-01-28T22:44:27+01:00",
+    "read": true,
+    "source": "webform",
+    "ip_address": "2a02:8071:a82:5ec0:8157:221e:964c:b08f",
+    "user_agent": "Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) SamsungBrowser\/29.0 Chrome\/136.0.0.0 Mobile Safari\/537.36",
+    "read_at": "2026-01-30T14:56:18+01:00",
+    "read_by": "admin"
+}

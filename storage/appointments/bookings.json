@@ -1,0 +1,20 @@
+[
+    {
+        "id": "AK-105FCC4D-251202",
+        "name": "Silas Kiener",
+        "email": "tueverinnerungkiener@gmail.com",
+        "phone": "785685765678",
+        "date": "2025-12-17",
+        "time": "12:00",
+        "type": "probefahrt",
+        "duration": 60,
+        "vehicle_id": "",
+        "message": "ghbmgzjjfhmfgjzhz",
+        "status": "cancelled",
+        "created_at": "2025-12-02T23:04:18+00:00",
+        "ip": "127.0.0.1",
+        "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/142.0.0.0 Safari\/537.36",
+        "cancelled_at": "2025-12-13T00:52:17+00:00",
+        "cancelled_by": "admin"
+    }
+]

@@ -1,0 +1,1765 @@
+{
+    "vehicles": {
+        "434351058": {
+            "adId": "434351058",
+            "title": "MINI ONE CLUBMAN",
+            "stats": {
+                "views": {
+                    "total": 47,
+                    "by_date": {
+                        "2025-12-17": 3,
+                        "2025-12-21": 1,
+                        "2025-12-22": 2,
+                        "2025-12-23": 2,
+                        "2025-12-26": 1,
+                        "2025-12-28": 2,
+                        "2025-12-29": 1,
+                        "2025-12-31": 2,
+                        "2026-01-02": 1,
+                        "2026-01-04": 2,
+                        "2026-01-05": 1,
+                        "2026-01-07": 1,
+                        "2026-01-12": 2,
+                        "2026-01-13": 1,
+                        "2026-01-15": 1,
+                        "2026-01-16": 1,
+                        "2026-01-20": 1,
+                        "2026-01-21": 1,
+                        "2026-01-24": 1,
+                        "2026-01-27": 1,
+                        "2026-02-01": 1,
+                        "2026-02-03": 2,
+                        "2026-02-06": 1,
+                        "2026-02-12": 1,
+                        "2026-02-13": 1,
+                        "2026-02-14": 1,
+                        "2026-02-21": 2,
+                        "2026-02-23": 1,
+                        "2026-02-24": 1,
+                        "2026-03-09": 1,
+                        "2026-03-16": 2,
+                        "2026-03-17": 1,
+                        "2026-03-18": 2,
+                        "2026-03-19": 2
+                    }
+                },
+                "interactions": {
+                    "contact_click": 1,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 1,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2025-12-17T05:12:57+00:00",
+                "last_viewed": "2026-03-19T19:39:47+00:00"
+            }
+        },
+        "432702078": {
+            "adId": "432702078",
+            "title": "SEAT Leon ST",
+            "stats": {
+                "views": {
+                    "total": 23,
+                    "by_date": {
+                        "2025-12-17": 1,
+                        "2025-12-20": 2,
+                        "2025-12-22": 1,
+                        "2025-12-28": 1,
+                        "2025-12-31": 1,
+                        "2026-01-01": 1,
+                        "2026-01-04": 1,
+                        "2026-01-05": 1,
+                        "2026-01-07": 1,
+                        "2026-01-08": 1,
+                        "2026-01-09": 1,
+                        "2026-01-10": 1,
+                        "2026-01-12": 2,
+                        "2026-01-13": 1,
+                        "2026-01-14": 1,
+                        "2026-01-21": 2,
+                        "2026-01-28": 1,
+                        "2026-01-30": 1,
+                        "2026-02-01": 1,
+                        "2026-02-03": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 1,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 1,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2025-12-17T05:13:00+00:00",
+                "last_viewed": "2026-02-03T07:56:04+00:00"
+            }
+        },
+        "424330185": {
+            "adId": "424330185",
+            "title": "SEAT Leon Style",
+            "stats": {
+                "views": {
+                    "total": 33,
+                    "by_date": {
+                        "2025-12-17": 3,
+                        "2025-12-18": 2,
+                        "2025-12-19": 2,
+                        "2025-12-21": 3,
+                        "2025-12-23": 4,
+                        "2025-12-25": 1,
+                        "2025-12-28": 1,
+                        "2025-12-31": 1,
+                        "2026-01-01": 1,
+                        "2026-01-04": 1,
+                        "2026-01-05": 2,
+                        "2026-01-12": 2,
+                        "2026-01-13": 1,
+                        "2026-01-14": 1,
+                        "2026-01-17": 1,
+                        "2026-01-20": 1,
+                        "2026-01-24": 1,
+                        "2026-01-25": 1,
+                        "2026-01-28": 1,
+                        "2026-01-30": 3
+                    }
+                },
+                "interactions": {
+                    "contact_click": 1,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2025-12-17T05:13:45+00:00",
+                "last_viewed": "2026-01-30T12:18:10+00:00"
+            }
+        },
+        "437064369": {
+            "adId": "437064369",
+            "title": "OPEL Mokka Klima",
+            "stats": {
+                "views": {
+                    "total": 33,
+                    "by_date": {
+                        "2025-12-17": 4,
+                        "2025-12-23": 2,
+                        "2025-12-26": 1,
+                        "2025-12-27": 1,
+                        "2025-12-31": 1,
+                        "2026-01-04": 1,
+                        "2026-01-07": 3,
+                        "2026-01-10": 1,
+                        "2026-01-12": 2,
+                        "2026-01-13": 1,
+                        "2026-01-19": 1,
+                        "2026-01-30": 1,
+                        "2026-02-01": 1,
+                        "2026-02-03": 1,
+                        "2026-02-13": 1,
+                        "2026-02-14": 1,
+                        "2026-02-21": 3,
+                        "2026-02-23": 1,
+                        "2026-03-02": 1,
+                        "2026-03-06": 2,
+                        "2026-03-08": 1,
+                        "2026-03-09": 1,
+                        "2026-03-19": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2025-12-17T05:13:53+00:00",
+                "last_viewed": "2026-03-19T22:37:37+00:00"
+            }
+        },
+        "443031966": {
+            "adId": "443031966",
+            "title": "SEAT Altea XL",
+            "stats": {
+                "views": {
+                    "total": 10,
+                    "by_date": {
+                        "2025-12-17": 2,
+                        "2025-12-20": 2,
+                        "2025-12-21": 1,
+                        "2025-12-23": 1,
+                        "2025-12-31": 1,
+                        "2026-01-02": 1,
+                        "2026-01-04": 1,
+                        "2026-01-07": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 1,
+                    "appointment_click": 0,
+                    "phone_click": 1,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 1,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2025-12-17T05:30:10+00:00",
+                "last_viewed": "2026-01-07T09:28:34+00:00"
+            }
+        },
+        "443010393": {
+            "adId": "443010393",
+            "title": "BMW 325 Kombi",
+            "stats": {
+                "views": {
+                    "total": 5,
+                    "by_date": {
+                        "2025-12-17": 1,
+                        "2025-12-20": 1,
+                        "2025-12-21": 1,
+                        "2025-12-22": 1,
+                        "2026-01-09": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 1
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2025-12-17T18:25:20+00:00",
+                "last_viewed": "2026-01-09T06:11:18+00:00"
+            }
+        },
+        "429589066": {
+            "adId": "429589066",
+            "title": "CUPRA Formentor VZ 2.0 TSI",
+            "stats": {
+                "views": {
+                    "total": 23,
+                    "by_date": {
+                        "2025-12-17": 1,
+                        "2025-12-18": 1,
+                        "2025-12-21": 2,
+                        "2025-12-22": 2,
+                        "2025-12-23": 1,
+                        "2026-01-01": 1,
+                        "2026-01-06": 1,
+                        "2026-01-11": 1,
+                        "2026-01-13": 1,
+                        "2026-01-15": 1,
+                        "2026-02-16": 1,
+                        "2026-02-20": 1,
+                        "2026-02-22": 2,
+                        "2026-02-23": 1,
+                        "2026-02-25": 3,
+                        "2026-03-03": 1,
+                        "2026-03-04": 1,
+                        "2026-03-06": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2025-12-17T19:13:34+00:00",
+                "last_viewed": "2026-03-06T13:36:55+00:00"
+            }
+        },
+        "443045655": {
+            "adId": "443045655",
+            "title": "CUPRA Leon Kombi VZ",
+            "stats": {
+                "views": {
+                    "total": 8,
+                    "by_date": {
+                        "2025-12-17": 1,
+                        "2025-12-21": 1,
+                        "2025-12-30": 1,
+                        "2026-01-11": 1,
+                        "2026-01-13": 1,
+                        "2026-01-15": 1,
+                        "2026-01-28": 2
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2025-12-17T19:13:47+00:00",
+                "last_viewed": "2026-01-28T21:49:10+00:00"
+            }
+        },
+        "441949739": {
+            "adId": "441949739",
+            "title": "Fahrzeug nicht gefunden",
+            "stats": {
+                "views": {
+                    "total": 14,
+                    "by_date": {
+                        "2025-12-17": 1,
+                        "2025-12-21": 1,
+                        "2026-01-02": 1,
+                        "2026-01-10": 1,
+                        "2026-01-27": 1,
+                        "2026-02-11": 2,
+                        "2026-02-12": 1,
+                        "2026-02-13": 5,
+                        "2026-02-14": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2025-12-17T19:13:50+00:00",
+                "last_viewed": "2026-02-14T11:14:17+00:00"
+            }
+        },
+        "438284434": {
+            "adId": "438284434",
+            "title": "SEAT Arona FR",
+            "stats": {
+                "views": {
+                    "total": 8,
+                    "by_date": {
+                        "2025-12-17": 1,
+                        "2025-12-18": 1,
+                        "2025-12-21": 1,
+                        "2026-01-01": 2,
+                        "2026-01-11": 1,
+                        "2026-01-17": 1,
+                        "2026-01-26": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2025-12-17T19:13:55+00:00",
+                "last_viewed": "2026-01-26T07:37:39+00:00"
+            }
+        },
+        "436045578": {
+            "adId": "436045578",
+            "title": "SEAT Arona FR",
+            "stats": {
+                "views": {
+                    "total": 7,
+                    "by_date": {
+                        "2025-12-17": 1,
+                        "2025-12-21": 1,
+                        "2026-01-01": 1,
+                        "2026-01-17": 1,
+                        "2026-01-26": 1,
+                        "2026-02-19": 1,
+                        "2026-03-02": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2025-12-17T19:14:02+00:00",
+                "last_viewed": "2026-03-02T08:24:16+00:00"
+            }
+        },
+        "437903850": {
+            "adId": "437903850",
+            "title": "JAGUAR F-Pace Automatik",
+            "stats": {
+                "views": {
+                    "total": 19,
+                    "by_date": {
+                        "2025-12-17": 1,
+                        "2025-12-20": 1,
+                        "2025-12-22": 1,
+                        "2026-01-05": 1,
+                        "2026-01-11": 1,
+                        "2026-01-12": 1,
+                        "2026-01-13": 1,
+                        "2026-01-14": 1,
+                        "2026-01-15": 2,
+                        "2026-02-04": 1,
+                        "2026-02-15": 1,
+                        "2026-02-27": 2,
+                        "2026-03-02": 1,
+                        "2026-03-05": 1,
+                        "2026-03-09": 1,
+                        "2026-03-11": 1,
+                        "2026-03-17": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2025-12-17T19:15:38+00:00",
+                "last_viewed": "2026-03-17T21:31:19+00:00"
+            }
+        },
+        "438380722": {
+            "adId": "438380722",
+            "title": "Fahrzeug nicht gefunden",
+            "stats": {
+                "views": {
+                    "total": 13,
+                    "by_date": {
+                        "2025-12-17": 1,
+                        "2025-12-20": 1,
+                        "2025-12-23": 1,
+                        "2025-12-25": 1,
+                        "2026-01-04": 1,
+                        "2026-01-08": 1,
+                        "2026-01-15": 1,
+                        "2026-01-16": 1,
+                        "2026-01-17": 1,
+                        "2026-01-26": 1,
+                        "2026-02-06": 1,
+                        "2026-02-17": 1,
+                        "2026-03-02": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2025-12-17T19:16:01+00:00",
+                "last_viewed": "2026-03-02T06:49:45+00:00"
+            }
+        },
+        "433640336": {
+            "adId": "433640336",
+            "title": "AUDI A3 Sportback",
+            "stats": {
+                "views": {
+                    "total": 15,
+                    "by_date": {
+                        "2025-12-17": 1,
+                        "2025-12-20": 1,
+                        "2025-12-23": 1,
+                        "2026-01-02": 1,
+                        "2026-01-11": 2,
+                        "2026-01-13": 1,
+                        "2026-01-16": 1,
+                        "2026-01-21": 1,
+                        "2026-01-24": 1,
+                        "2026-02-26": 1,
+                        "2026-02-27": 1,
+                        "2026-03-06": 1,
+                        "2026-03-09": 1,
+                        "2026-03-11": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2025-12-17T19:16:44+00:00",
+                "last_viewed": "2026-03-11T14:51:24+00:00"
+            }
+        },
+        "438621100": {
+            "adId": "438621100",
+            "title": "RENAULT Captur Klima",
+            "stats": {
+                "views": {
+                    "total": 16,
+                    "by_date": {
+                        "2025-12-17": 1,
+                        "2026-01-07": 1,
+                        "2026-01-08": 1,
+                        "2026-01-13": 1,
+                        "2026-01-16": 1,
+                        "2026-01-17": 1,
+                        "2026-02-12": 1,
+                        "2026-02-15": 2,
+                        "2026-02-17": 1,
+                        "2026-02-21": 1,
+                        "2026-02-25": 1,
+                        "2026-02-28": 1,
+                        "2026-03-05": 1,
+                        "2026-03-07": 1,
+                        "2026-03-09": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2025-12-17T19:16:59+00:00",
+                "last_viewed": "2026-03-09T11:27:36+00:00"
+            }
+        },
+        "443126612": {
+            "adId": "443126612",
+            "title": "FORD Transit Custom Kombi",
+            "stats": {
+                "views": {
+                    "total": 11,
+                    "by_date": {
+                        "2025-12-17": 1,
+                        "2025-12-22": 1,
+                        "2025-12-23": 1,
+                        "2026-01-11": 2,
+                        "2026-01-14": 1,
+                        "2026-01-16": 1,
+                        "2026-02-07": 1,
+                        "2026-02-09": 1,
+                        "2026-03-02": 1,
+                        "2026-03-13": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2025-12-17T19:17:59+00:00",
+                "last_viewed": "2026-03-13T12:51:32+00:00"
+            }
+        },
+        "370471280": {
+            "adId": "370471280",
+            "title": "SEAT Leon Kombi",
+            "stats": {
+                "views": {
+                    "total": 13,
+                    "by_date": {
+                        "2025-12-17": 1,
+                        "2025-12-21": 1,
+                        "2025-12-30": 1,
+                        "2026-01-04": 1,
+                        "2026-01-05": 1,
+                        "2026-01-07": 1,
+                        "2026-01-17": 1,
+                        "2026-02-02": 1,
+                        "2026-02-17": 1,
+                        "2026-02-21": 1,
+                        "2026-02-28": 1,
+                        "2026-03-06": 1,
+                        "2026-03-17": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2025-12-17T19:18:32+00:00",
+                "last_viewed": "2026-03-17T09:39:53+00:00"
+            }
+        },
+        "443487448": {
+            "adId": "443487448",
+            "title": "OPEL Meriva",
+            "stats": {
+                "views": {
+                    "total": 26,
+                    "by_date": {
+                        "2025-12-19": 2,
+                        "2025-12-20": 1,
+                        "2025-12-21": 1,
+                        "2025-12-22": 1,
+                        "2025-12-28": 2,
+                        "2025-12-31": 1,
+                        "2026-01-01": 2,
+                        "2026-01-05": 1,
+                        "2026-01-07": 1,
+                        "2026-01-12": 3,
+                        "2026-01-13": 3,
+                        "2026-01-14": 1,
+                        "2026-01-23": 1,
+                        "2026-01-24": 1,
+                        "2026-01-25": 1,
+                        "2026-01-27": 1,
+                        "2026-01-28": 1,
+                        "2026-02-01": 1,
+                        "2026-02-03": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 1,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2025-12-19T22:08:53+00:00",
+                "last_viewed": "2026-02-03T07:57:06+00:00"
+            }
+        },
+        "433070576": {
+            "adId": "433070576",
+            "title": "PEUGEOT 308 SW Allure",
+            "stats": {
+                "views": {
+                    "total": 28,
+                    "by_date": {
+                        "2025-12-19": 1,
+                        "2025-12-20": 1,
+                        "2025-12-22": 1,
+                        "2026-01-07": 1,
+                        "2026-01-12": 2,
+                        "2026-01-13": 2,
+                        "2026-01-14": 1,
+                        "2026-01-16": 1,
+                        "2026-01-19": 1,
+                        "2026-01-24": 1,
+                        "2026-01-28": 1,
+                        "2026-01-31": 1,
+                        "2026-02-02": 2,
+                        "2026-02-04": 1,
+                        "2026-02-14": 1,
+                        "2026-02-16": 1,
+                        "2026-02-19": 1,
+                        "2026-02-20": 1,
+                        "2026-02-21": 3,
+                        "2026-02-23": 1,
+                        "2026-03-09": 2,
+                        "2026-03-19": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2025-12-19T22:11:54+00:00",
+                "last_viewed": "2026-03-19T08:36:48+00:00"
+            }
+        },
+        "439934938": {
+            "adId": "439934938",
+            "title": "SEAT Leon 1.5 TSI",
+            "stats": {
+                "views": {
+                    "total": 11,
+                    "by_date": {
+                        "2025-12-21": 1,
+                        "2025-12-29": 1,
+                        "2026-01-03": 1,
+                        "2026-01-15": 2,
+                        "2026-01-31": 3,
+                        "2026-02-28": 1,
+                        "2026-03-16": 1,
+                        "2026-03-17": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2025-12-21T06:03:37+00:00",
+                "last_viewed": "2026-03-17T09:40:45+00:00"
+            }
+        },
+        "444223507": {
+            "adId": "444223507",
+            "title": "SEAT Leon Sportstourer 1.5 TSI 85 kW Style",
+            "stats": {
+                "views": {
+                    "total": 12,
+                    "by_date": {
+                        "2025-12-21": 1,
+                        "2026-01-03": 2,
+                        "2026-01-10": 1,
+                        "2026-01-11": 1,
+                        "2026-01-18": 1,
+                        "2026-01-31": 1,
+                        "2026-02-19": 1,
+                        "2026-02-28": 1,
+                        "2026-03-03": 1,
+                        "2026-03-15": 1,
+                        "2026-03-17": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2025-12-21T06:03:44+00:00",
+                "last_viewed": "2026-03-17T09:40:46+00:00"
+            }
+        },
+        "436024046": {
+            "adId": "436024046",
+            "title": "SEAT Ibiza FR",
+            "stats": {
+                "views": {
+                    "total": 6,
+                    "by_date": {
+                        "2025-12-21": 1,
+                        "2026-01-07": 1,
+                        "2026-01-15": 1,
+                        "2026-02-11": 1,
+                        "2026-02-24": 1,
+                        "2026-03-11": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2025-12-21T06:04:09+00:00",
+                "last_viewed": "2026-03-11T09:42:29+00:00"
+            }
+        },
+        "441844147": {
+            "adId": "441844147",
+            "title": "VW Passat Variant",
+            "stats": {
+                "views": {
+                    "total": 24,
+                    "by_date": {
+                        "2025-12-22": 3,
+                        "2026-01-04": 1,
+                        "2026-01-07": 1,
+                        "2026-01-11": 1,
+                        "2026-01-12": 1,
+                        "2026-01-13": 1,
+                        "2026-01-14": 1,
+                        "2026-01-16": 1,
+                        "2026-01-27": 1,
+                        "2026-01-31": 1,
+                        "2026-02-02": 2,
+                        "2026-02-04": 1,
+                        "2026-02-07": 1,
+                        "2026-02-21": 1,
+                        "2026-02-25": 2,
+                        "2026-03-02": 1,
+                        "2026-03-05": 1,
+                        "2026-03-07": 1,
+                        "2026-03-17": 2
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2025-12-22T10:26:58+00:00",
+                "last_viewed": "2026-03-17T15:54:45+00:00"
+            }
+        },
+        "357171728": {
+            "adId": "357171728",
+            "title": "SEAT Ibiza Style",
+            "stats": {
+                "views": {
+                    "total": 19,
+                    "by_date": {
+                        "2025-12-23": 1,
+                        "2025-12-25": 1,
+                        "2026-01-01": 1,
+                        "2026-01-03": 1,
+                        "2026-01-05": 2,
+                        "2026-01-13": 1,
+                        "2026-01-15": 1,
+                        "2026-01-20": 1,
+                        "2026-01-24": 2,
+                        "2026-01-25": 1,
+                        "2026-02-04": 1,
+                        "2026-02-11": 1,
+                        "2026-02-14": 1,
+                        "2026-02-17": 1,
+                        "2026-02-28": 2,
+                        "2026-03-09": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2025-12-23T21:41:36+00:00",
+                "last_viewed": "2026-03-09T11:26:13+00:00"
+            }
+        },
+        "441940664": {
+            "adId": "441940664",
+            "title": "SEAT Leon SC FR",
+            "stats": {
+                "views": {
+                    "total": 12,
+                    "by_date": {
+                        "2025-12-28": 1,
+                        "2026-01-01": 2,
+                        "2026-01-05": 1,
+                        "2026-01-07": 1,
+                        "2026-01-11": 1,
+                        "2026-01-21": 1,
+                        "2026-01-24": 1,
+                        "2026-01-28": 1,
+                        "2026-02-05": 1,
+                        "2026-02-25": 1,
+                        "2026-02-28": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2025-12-27T23:58:21+00:00",
+                "last_viewed": "2026-02-28T10:36:30+00:00"
+            }
+        },
+        "444227912": {
+            "adId": "444227912",
+            "title": "SEAT Leon 1.5 TSI 85kW Style",
+            "stats": {
+                "views": {
+                    "total": 11,
+                    "by_date": {
+                        "2025-12-29": 1,
+                        "2026-01-01": 1,
+                        "2026-01-15": 1,
+                        "2026-01-31": 5,
+                        "2026-02-01": 3
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2025-12-29T20:57:45+00:00",
+                "last_viewed": "2026-02-01T10:39:17+00:00"
+            }
+        },
+        "442231077": {
+            "adId": "442231077",
+            "title": "SEAT Ibiza Reference",
+            "stats": {
+                "views": {
+                    "total": 4,
+                    "by_date": {
+                        "2025-12-29": 1,
+                        "2026-01-01": 2,
+                        "2026-01-03": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2025-12-29T20:58:01+00:00",
+                "last_viewed": "2026-01-03T13:10:03+00:00"
+            }
+        },
+        "444231434": {
+            "adId": "444231434",
+            "title": "SEAT Ibiza Reference 1.0 MPI 80PS",
+            "stats": {
+                "views": {
+                    "total": 14,
+                    "by_date": {
+                        "2026-01-01": 1,
+                        "2026-01-03": 1,
+                        "2026-01-15": 1,
+                        "2026-01-20": 1,
+                        "2026-01-31": 1,
+                        "2026-02-04": 1,
+                        "2026-02-07": 1,
+                        "2026-02-11": 1,
+                        "2026-02-14": 1,
+                        "2026-02-28": 1,
+                        "2026-03-05": 1,
+                        "2026-03-09": 1,
+                        "2026-03-16": 1,
+                        "2026-03-20": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2026-01-01T12:35:21+00:00",
+                "last_viewed": "2026-03-20T14:20:45+00:00"
+            }
+        },
+        "407924473": {
+            "adId": "407924473",
+            "title": "FORD Focus Kombi",
+            "stats": {
+                "views": {
+                    "total": 15,
+                    "by_date": {
+                        "2026-01-04": 1,
+                        "2026-01-07": 2,
+                        "2026-01-11": 2,
+                        "2026-01-13": 1,
+                        "2026-01-17": 1,
+                        "2026-01-28": 1,
+                        "2026-01-31": 1,
+                        "2026-02-02": 1,
+                        "2026-02-21": 1,
+                        "2026-02-23": 1,
+                        "2026-03-02": 1,
+                        "2026-03-11": 1,
+                        "2026-03-17": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2026-01-04T20:30:25+00:00",
+                "last_viewed": "2026-03-17T09:39:48+00:00"
+            }
+        },
+        "445762822": {
+            "adId": "445762822",
+            "title": "MAZDA MX-30 Makoto Hybrid S-Dach*Navi*LED*Kamerea*TOP",
+            "stats": {
+                "views": {
+                    "total": 15,
+                    "by_date": {
+                        "2026-01-15": 3,
+                        "2026-01-16": 2,
+                        "2026-01-17": 1,
+                        "2026-01-20": 2,
+                        "2026-01-26": 1,
+                        "2026-01-28": 1,
+                        "2026-02-02": 1,
+                        "2026-02-07": 1,
+                        "2026-02-09": 1,
+                        "2026-02-15": 1,
+                        "2026-03-15": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2026-01-15T12:12:28+00:00",
+                "last_viewed": "2026-03-15T12:57:55+00:00"
+            }
+        },
+        "425466319": {
+            "adId": "425466319",
+            "title": "NISSAN Juke Acenta",
+            "stats": {
+                "views": {
+                    "total": 8,
+                    "by_date": {
+                        "2026-01-17": 1,
+                        "2026-01-19": 1,
+                        "2026-01-20": 1,
+                        "2026-01-31": 1,
+                        "2026-02-12": 1,
+                        "2026-02-13": 1,
+                        "2026-03-03": 1,
+                        "2026-03-10": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2026-01-17T18:47:51+00:00",
+                "last_viewed": "2026-03-10T13:21:29+00:00"
+            }
+        },
+        "445699467": {
+            "adId": "445699467",
+            "title": "BMW X1 Autom*Navi*EPHv+h*Sitzh*Bluet*Heckkl.el.*USB",
+            "stats": {
+                "views": {
+                    "total": 4,
+                    "by_date": {
+                        "2026-01-20": 1,
+                        "2026-01-26": 1,
+                        "2026-01-31": 1,
+                        "2026-02-02": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2026-01-20T03:43:47+00:00",
+                "last_viewed": "2026-02-02T16:01:38+00:00"
+            }
+        },
+        "446262462": {
+            "adId": "446262462",
+            "title": "SEAT Altea XL Klima*EPH v+h*Sitzh*CD*Tempomat*",
+            "stats": {
+                "views": {
+                    "total": 28,
+                    "by_date": {
+                        "2026-01-21": 1,
+                        "2026-01-23": 1,
+                        "2026-01-28": 2,
+                        "2026-02-01": 1,
+                        "2026-02-03": 1,
+                        "2026-02-05": 1,
+                        "2026-02-06": 1,
+                        "2026-02-09": 1,
+                        "2026-02-13": 1,
+                        "2026-02-14": 1,
+                        "2026-02-21": 2,
+                        "2026-02-23": 1,
+                        "2026-03-02": 1,
+                        "2026-03-04": 2,
+                        "2026-03-06": 2,
+                        "2026-03-09": 1,
+                        "2026-03-11": 1,
+                        "2026-03-16": 3,
+                        "2026-03-18": 1,
+                        "2026-03-19": 1,
+                        "2026-03-20": 2
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2026-01-21T15:53:58+00:00",
+                "last_viewed": "2026-03-20T12:56:51+00:00"
+            }
+        },
+        "446342664": {
+            "adId": "446342664",
+            "title": "VW Golf VI Style Klima*S-Dach*Sitzh*Bluet*Allwetter",
+            "stats": {
+                "views": {
+                    "total": 41,
+                    "by_date": {
+                        "2026-01-22": 1,
+                        "2026-01-24": 1,
+                        "2026-01-26": 1,
+                        "2026-01-27": 1,
+                        "2026-01-28": 2,
+                        "2026-01-30": 2,
+                        "2026-01-31": 1,
+                        "2026-02-01": 1,
+                        "2026-02-02": 1,
+                        "2026-02-03": 1,
+                        "2026-02-05": 2,
+                        "2026-02-14": 1,
+                        "2026-02-21": 3,
+                        "2026-02-23": 1,
+                        "2026-03-02": 1,
+                        "2026-03-03": 2,
+                        "2026-03-04": 2,
+                        "2026-03-05": 1,
+                        "2026-03-07": 1,
+                        "2026-03-09": 2,
+                        "2026-03-11": 1,
+                        "2026-03-13": 1,
+                        "2026-03-14": 2,
+                        "2026-03-15": 2,
+                        "2026-03-16": 2,
+                        "2026-03-17": 1,
+                        "2026-03-18": 2,
+                        "2026-03-20": 2
+                    }
+                },
+                "interactions": {
+                    "contact_click": 3,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 1,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2026-01-22T21:02:39+00:00",
+                "last_viewed": "2026-03-20T12:55:44+00:00"
+            }
+        },
+        "446430383": {
+            "adId": "446430383",
+            "title": "CUPRA Formentor 1.5 eTSI 110 kW",
+            "stats": {
+                "views": {
+                    "total": 14,
+                    "by_date": {
+                        "2026-01-23": 2,
+                        "2026-01-26": 1,
+                        "2026-01-31": 1,
+                        "2026-02-03": 1,
+                        "2026-02-17": 1,
+                        "2026-02-19": 1,
+                        "2026-02-23": 1,
+                        "2026-02-27": 1,
+                        "2026-03-04": 1,
+                        "2026-03-06": 1,
+                        "2026-03-09": 1,
+                        "2026-03-15": 1,
+                        "2026-03-19": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2026-01-23T13:03:51+00:00",
+                "last_viewed": "2026-03-19T05:41:11+00:00"
+            }
+        },
+        "446348078": {
+            "adId": "446348078",
+            "title": "FORD Fiesta Cool &amp; Connect",
+            "stats": {
+                "views": {
+                    "total": 2,
+                    "by_date": {
+                        "2026-01-24": 1,
+                        "2026-01-26": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2026-01-24T12:06:01+00:00",
+                "last_viewed": "2026-01-26T19:02:31+00:00"
+            }
+        },
+        "446146302": {
+            "adId": "446146302",
+            "title": "SEAT Ibiza Navi*LED*EPH*Sitzh*Bluet*Kamera*ACC*Kessy",
+            "stats": {
+                "views": {
+                    "total": 12,
+                    "by_date": {
+                        "2026-01-25": 1,
+                        "2026-02-04": 1,
+                        "2026-02-07": 1,
+                        "2026-02-11": 1,
+                        "2026-02-17": 1,
+                        "2026-02-28": 1,
+                        "2026-03-02": 1,
+                        "2026-03-09": 1,
+                        "2026-03-15": 1,
+                        "2026-03-19": 2,
+                        "2026-03-20": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2026-01-25T17:13:43+00:00",
+                "last_viewed": "2026-03-20T14:18:05+00:00"
+            }
+        },
+        "446267275": {
+            "adId": "446267275",
+            "title": "SKODA Karoq DSG LED*Navi*ACC*Kessy*Kamera*S-Dach*Sitzh",
+            "stats": {
+                "views": {
+                    "total": 7,
+                    "by_date": {
+                        "2026-01-27": 2,
+                        "2026-02-02": 1,
+                        "2026-02-07": 1,
+                        "2026-02-21": 1,
+                        "2026-02-27": 1,
+                        "2026-02-28": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2026-01-27T08:08:41+00:00",
+                "last_viewed": "2026-02-28T19:28:55+00:00"
+            }
+        },
+        "447490675": {
+            "adId": "447490675",
+            "title": "KIA Rio Edition 7 Klima*CD",
+            "stats": {
+                "views": {
+                    "total": 15,
+                    "by_date": {
+                        "2026-02-06": 2,
+                        "2026-02-13": 1,
+                        "2026-02-14": 2,
+                        "2026-02-19": 1,
+                        "2026-02-20": 1,
+                        "2026-02-21": 2,
+                        "2026-03-02": 1,
+                        "2026-03-03": 1,
+                        "2026-03-04": 4
+                    }
+                },
+                "interactions": {
+                    "contact_click": 1,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 1,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2026-02-06T17:10:46+00:00",
+                "last_viewed": "2026-03-04T14:12:53+00:00"
+            }
+        },
+        "447411218": {
+            "adId": "447411218",
+            "title": "MAZDA CX-5 Allrad Automatik*LED*Navi+Kamera*Sitzh*EPH*",
+            "stats": {
+                "views": {
+                    "total": 6,
+                    "by_date": {
+                        "2026-02-08": 1,
+                        "2026-02-09": 1,
+                        "2026-02-12": 1,
+                        "2026-02-13": 1,
+                        "2026-02-15": 1,
+                        "2026-03-16": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2026-02-08T21:40:29+00:00",
+                "last_viewed": "2026-03-16T15:48:57+00:00"
+            }
+        },
+        "447547375": {
+            "adId": "447547375",
+            "title": "SEAT Alhambra 7-Sitze*Xenon*Navi*Kamera*Sitzh*EPH*",
+            "stats": {
+                "views": {
+                    "total": 7,
+                    "by_date": {
+                        "2026-02-09": 1,
+                        "2026-02-10": 2,
+                        "2026-02-21": 2,
+                        "2026-03-11": 1,
+                        "2026-03-17": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2026-02-09T12:26:52+00:00",
+                "last_viewed": "2026-03-17T09:40:00+00:00"
+            }
+        },
+        "448136982": {
+            "adId": "448136982",
+            "title": "VW Golf VII Highline Xenon*EPH*Sitzh*Allwetterr*CD",
+            "stats": {
+                "views": {
+                    "total": 13,
+                    "by_date": {
+                        "2026-02-13": 1,
+                        "2026-02-25": 1,
+                        "2026-02-28": 1,
+                        "2026-03-04": 3,
+                        "2026-03-06": 1,
+                        "2026-03-07": 1,
+                        "2026-03-09": 4,
+                        "2026-03-10": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2026-02-13T18:02:56+00:00",
+                "last_viewed": "2026-03-10T09:11:04+00:00"
+            }
+        },
+        "448036707": {
+            "adId": "448036707",
+            "title": "OPEL Corsa F GS 1.2 Turbo Automatik",
+            "stats": {
+                "views": {
+                    "total": 7,
+                    "by_date": {
+                        "2026-02-17": 1,
+                        "2026-02-25": 1,
+                        "2026-03-03": 2,
+                        "2026-03-06": 1,
+                        "2026-03-15": 1,
+                        "2026-03-16": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 1,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2026-02-17T10:50:21+00:00",
+                "last_viewed": "2026-03-16T22:47:13+00:00"
+            }
+        },
+        "448118350": {
+            "adId": "448118350",
+            "title": "CUPRA Born 170 kW Navi*LED*Kamera*Sitzh*EPH*Kessy*ACC",
+            "stats": {
+                "views": {
+                    "total": 3,
+                    "by_date": {
+                        "2026-02-17": 1,
+                        "2026-02-26": 1,
+                        "2026-03-17": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2026-02-17T19:52:38+00:00",
+                "last_viewed": "2026-03-17T21:33:01+00:00"
+            }
+        },
+        "447939742": {
+            "adId": "447939742",
+            "title": "OPEL Astra Kombi Navi*Klima*EPHv+h*Sitzh*Bluet*USB*",
+            "stats": {
+                "views": {
+                    "total": 7,
+                    "by_date": {
+                        "2026-02-20": 2,
+                        "2026-02-21": 1,
+                        "2026-03-02": 1,
+                        "2026-03-04": 1,
+                        "2026-03-05": 1,
+                        "2026-03-07": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 1,
+                    "appointment_click": 0,
+                    "phone_click": 1,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2026-02-20T09:14:32+00:00",
+                "last_viewed": "2026-03-07T11:46:32+00:00"
+            }
+        },
+        "448876929": {
+            "adId": "448876929",
+            "title": "JEEP Compass Plug-In Hybrid Allrad*Automatik*Navi*",
+            "stats": {
+                "views": {
+                    "total": 2,
+                    "by_date": {
+                        "2026-02-26": 1,
+                        "2026-02-27": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2026-02-26T16:06:16+00:00",
+                "last_viewed": "2026-02-27T06:02:58+00:00"
+            }
+        },
+        "448806629": {
+            "adId": "448806629",
+            "title": "SEAT Ibiza FR",
+            "stats": {
+                "views": {
+                    "total": 2,
+                    "by_date": {
+                        "2026-02-28": 1,
+                        "2026-03-09": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2026-02-28T19:29:04+00:00",
+                "last_viewed": "2026-03-09T00:01:57+00:00"
+            }
+        },
+        "449033413": {
+            "adId": "449033413",
+            "title": "BMW 320 Kombi Allrad*Hybrid*Autom*Navi*LED*Kamera*",
+            "stats": {
+                "views": {
+                    "total": 3,
+                    "by_date": {
+                        "2026-03-04": 1,
+                        "2026-03-13": 2
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2026-03-04T20:01:26+00:00",
+                "last_viewed": "2026-03-13T22:52:31+00:00"
+            }
+        },
+        "449925929": {
+            "adId": "449925929",
+            "title": "SKODA Yeti Allrad*AHK*Standh*Xenon*Navi*EPH*Sitzh*CD",
+            "stats": {
+                "views": {
+                    "total": 3,
+                    "by_date": {
+                        "2026-03-13": 1,
+                        "2026-03-17": 1,
+                        "2026-03-18": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2026-03-13T18:37:15+00:00",
+                "last_viewed": "2026-03-18T12:57:19+00:00"
+            }
+        },
+        "450112882": {
+            "adId": "450112882",
+            "title": "VW Tiguan Allrad DSG*Xenon*Navi*EPH*Sitzh*Bluet*",
+            "stats": {
+                "views": {
+                    "total": 4,
+                    "by_date": {
+                        "2026-03-14": 1,
+                        "2026-03-15": 1,
+                        "2026-03-16": 1,
+                        "2026-03-20": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2026-03-14T11:55:39+00:00",
+                "last_viewed": "2026-03-20T14:17:42+00:00"
+            }
+        },
+        "448787663": {
+            "adId": "448787663",
+            "title": "SEAT Leon Sportstourer 1.5 TSI 85kW Style,5J.Garantie",
+            "stats": {
+                "views": {
+                    "total": 2,
+                    "by_date": {
+                        "2026-03-15": 1,
+                        "2026-03-16": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2026-03-15T12:59:35+00:00",
+                "last_viewed": "2026-03-15T23:21:22+00:00"
+            }
+        },
+        "449823077": {
+            "adId": "449823077",
+            "title": "SEAT Leon FR Autom*Hybrid*LED*Navi*Kamera*ACC*Kessy",
+            "stats": {
+                "views": {
+                    "total": 1,
+                    "by_date": {
+                        "2026-03-16": 1
+                    }
+                },
+                "interactions": {
+                    "contact_click": 0,
+                    "appointment_click": 0,
+                    "phone_click": 0,
+                    "whatsapp_click": 0
+                },
+                "conversions": {
+                    "contact_submitted": 0,
+                    "appointment_booked": 0
+                },
+                "first_seen": "2026-03-15T23:19:59+00:00",
+                "last_viewed": "2026-03-15T23:19:59+00:00"
+            }
+        }
+    },
+    "global_stats": {
+        "total_views": 686,
+        "total_interactions": 14,
+        "total_conversions": 5
+    },
+    "mobile_de_sync": {
+        "mobile_seller_id": null,
+        "seller_id_cached_at": null,
+        "last_sync": null,
+        "sync_status": "idle",
+        "vehicles_synced": 0,
+        "errors": []
+    },
+    "version": "1.0",
+    "updated_at": "2026-03-20T14:20:45+00:00"
+}

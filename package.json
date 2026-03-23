@@ -1,0 +1,15 @@
+{
+  "name": "azkiener-website",
+  "version": "1.0.0",
+  "description": "Autozentrum Kiener Website",
+  "scripts": {
+    "build:css": "tailwindcss -i ./htdocs/assets/css/tailwind-input.css -o ./htdocs/assets/css/tailwind.css --minify",
+    "watch:css": "tailwindcss -i ./htdocs/assets/css/tailwind-input.css -o ./htdocs/assets/css/tailwind.css --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "tailwindcss": "^3.4.1"
+  }
+}

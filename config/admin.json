@@ -1,0 +1,29 @@
+{
+  "admin": {
+    "username": "admin",
+    "password_hash": "$2y$12$XDkZ/Yu0cAH0os1sOE07SuAQbz7ECwgyvjvsNPODQnlqIaU.tFplK",
+    "session_lifetime_hours": 8,
+    "max_login_attempts": 5,
+    "lockout_minutes": 30
+  },
+  "security": {
+    "allowed_ips": [],
+    "require_https": false,
+    "csrf_token_lifetime_minutes": 60
+  },
+  "dashboard": {
+    "stats_cache_minutes": 5,
+    "recent_items_count": 10
+  },
+  "api_keys": {
+    "mobile_de_refresh": "your-mobile-de-api-key",
+    "admin_api": "1f3328bb04881760cf9"
+  },
+  "paths": {
+    "visitor_log": "../storage/visitors/",
+    "contact_log": "../storage/contact/",
+    "appointments": "../storage/appointments/",
+    "newsletter": "../storage/newsletter/",
+    "cache": "../storage/cache/"
+  }
+}

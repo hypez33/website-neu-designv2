@@ -1,0 +1,17 @@
+{
+    "name": "Silas Kiener",
+    "email": "silaskiener@googlemail.com",
+    "phone": "015772161509",
+    "message": "Hello das ist ein Test",
+    "subject": "anfrage",
+    "privacy_accepted": true,
+    "vehicle_id": "",
+    "timestamp": "2025-12-17T03:27:42+01:00",
+    "read": false,
+    "source": "webform",
+    "ip_address": "2a09:bac3:291a:1b4b::2b8:70",
+    "user_agent": "Mozilla\/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit\/605.1.15 (KHTML, like Gecko) Version\/26.2 Mobile\/15E148 Safari\/604.1",
+    "deleted": true,
+    "deleted_at": "2025-12-17T06:07:28+01:00",
+    "deleted_by": "admin"
+}

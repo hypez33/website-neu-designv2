@@ -1,0 +1,115 @@
+{"timestamp":"2025-12-01T15:12:02+00:00","action":"login_success","user":"admin","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1"}}
+{"timestamp":"2025-12-01T16:17:01+00:00","action":"login_success","user":"admin","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1"}}
+{"timestamp":"2025-12-01T17:41:56+00:00","action":"mobile_de_sync_manual","user":"admin","ip":"127.0.0.1","data":{"success":false,"synced":0,"errors":["Seller-ID konnte nicht ermittelt werden"],"error":"Seller-ID konnte nicht ermittelt werden"}}
+{"timestamp":"2025-12-01T17:53:04+00:00","action":"mobile_de_sync_manual","user":"admin","ip":"127.0.0.1","data":{"success":false,"synced":0,"errors":["Fahrzeug 434351058: HTTP 401"],"error":"mobile.de Login fehlgeschlagen (HTTP 401). Bitte Zugangsdaten\/Vertriebscodes prüfen."}}
+{"timestamp":"2025-12-01T17:56:22+00:00","action":"mobile_de_sync_manual","user":"admin","ip":"127.0.0.1","data":{"success":false,"synced":0,"errors":["Fahrzeug 434351058: HTTP 401"],"error":"mobile.de Login fehlgeschlagen (HTTP 401). Bitte Zugangsdaten\/Vertriebscodes prüfen."}}
+{"timestamp":"2025-12-01T18:47:05+00:00","action":"login_failed","user":"anonymous","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/142.0.0.0 Safari\/537.36"}}
+{"timestamp":"2025-12-01T18:47:06+00:00","action":"login_failed","user":"anonymous","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/142.0.0.0 Safari\/537.36"}}
+{"timestamp":"2025-12-01T18:48:16+00:00","action":"login_success","user":"admin","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1"}}
+{"timestamp":"2025-12-01T18:48:24+00:00","action":"mobile_de_sync_manual","user":"admin","ip":"127.0.0.1","data":{"success":false,"synced":0,"errors":["Fahrzeug 434351058: HTTP 401"],"error":"mobile.de Login fehlgeschlagen (HTTP 401). Bitte Zugangsdaten\/Vertriebscodes prüfen."}}
+{"timestamp":"2025-12-01T19:14:56+00:00","action":"login_success","user":"admin","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1"}}
+{"timestamp":"2025-12-02T22:54:01+00:00","action":"login_success","user":"admin","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1"}}
+{"timestamp":"2025-12-02T23:09:10+00:00","action":"slot_blocked","user":"admin","ip":"127.0.0.1","data":{"id":"BLOCK-1EC7E65A","date":"2025-12-03","time":"15:15","duration":480,"reason":"","created_at":"2025-12-02T23:09:10+00:00","created_by":"admin"}}
+{"timestamp":"2025-12-10T18:39:29+00:00","action":"login_failed","user":"anonymous","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/142.0.0.0 Safari\/537.36"}}
+{"timestamp":"2025-12-10T18:39:31+00:00","action":"login_failed","user":"anonymous","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/142.0.0.0 Safari\/537.36"}}
+{"timestamp":"2025-12-10T18:42:53+00:00","action":"login_success","user":"admin","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1"}}
+{"timestamp":"2025-12-11T02:27:44+00:00","action":"login_success","user":"admin","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1"}}
+{"timestamp":"2025-12-11T02:28:05+00:00","action":"slot_unblocked","user":"admin","ip":"127.0.0.1","data":{"id":"BLOCK-1EC7E65A"}}
+{"timestamp":"2025-12-11T02:29:23+00:00","action":"vehicle_refresh_requested","user":"admin","ip":"127.0.0.1","data":{"count":32}}
+{"timestamp":"2025-12-11T02:42:19+00:00","action":"login_success","user":"admin","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1"}}
+{"timestamp":"2025-12-11T02:50:53+00:00","action":"vehicle_refresh_requested","user":"admin","ip":"127.0.0.1","data":{"count":32}}
+{"timestamp":"2025-12-11T20:07:52+00:00","action":"login_success","user":"admin","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1"}}
+{"timestamp":"2025-12-13T00:05:44+00:00","action":"login_success","user":"admin","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1"}}
+{"timestamp":"2025-12-13T00:52:17+00:00","action":"appointment_cancelled","user":"admin","ip":"127.0.0.1","data":{"id":"AK-105FCC4D-251202"}}
+{"timestamp":"2025-12-13T03:20:50+00:00","action":"login_success","user":"admin","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1"}}
+{"timestamp":"2025-12-13T03:20:57+00:00","action":"cache_cleared","user":"admin","ip":"127.0.0.1","data":{"files":4}}
+{"timestamp":"2025-12-13T03:21:33+00:00","action":"vehicle_refresh_requested","user":"admin","ip":"127.0.0.1","data":{"count":31}}
+{"timestamp":"2025-12-13T03:23:50+00:00","action":"login_success","user":"admin","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1"}}
+{"timestamp":"2025-12-15T21:19:06+00:00","action":"login_success","user":"admin","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1"}}
+{"timestamp":"2025-12-15T21:27:31+00:00","action":"login_success","user":"admin","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1"}}
+{"timestamp":"2025-12-15T22:18:55+00:00","action":"login_success","user":"admin","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1"}}
+{"timestamp":"2025-12-15T22:19:33+00:00","action":"login_success","user":"admin","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1"}}
+{"timestamp":"2025-12-16T01:45:20+01:00","action":"login_success","user":"admin","ip":"2a09:bac2:291f:1282::1d8:180","data":{"username":"admin","ip":"2a09:bac2:291f:1282::1d8:180"}}
+{"timestamp":"2025-12-16T04:25:57+01:00","action":"login_success","user":"admin","ip":"2a09:bac3:2919:2478::3a2:1e","data":{"username":"admin","ip":"2a09:bac3:2919:2478::3a2:1e"}}
+{"timestamp":"2025-12-16T15:40:47+00:00","action":"login_failed","user":"anonymous","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/142.0.0.0 Safari\/537.36"}}
+{"timestamp":"2025-12-16T15:40:51+00:00","action":"login_failed","user":"anonymous","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/142.0.0.0 Safari\/537.36"}}
+{"timestamp":"2025-12-16T15:42:19+00:00","action":"login_failed","user":"anonymous","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/142.0.0.0 Safari\/537.36"}}
+{"timestamp":"2025-12-16T15:42:24+00:00","action":"login_success","user":"admin","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1"}}
+{"timestamp":"2025-12-16T15:51:40+00:00","action":"logout","user":"anonymous","ip":"127.0.0.1","data":[]}
+{"timestamp":"2025-12-16T15:51:42+00:00","action":"login_success","user":"admin","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1"}}
+{"timestamp":"2025-12-16T16:15:39+00:00","action":"login_success","user":"admin","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1"}}
+{"timestamp":"2025-12-16T16:27:08+00:00","action":"login_success","user":"admin","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1"}}
+{"timestamp":"2025-12-16T16:32:24+00:00","action":"login_success","user":"admin","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1"}}
+{"timestamp":"2025-12-16T16:32:37+00:00","action":"contact_deleted","user":"admin","ip":"127.0.0.1","data":{"file":"20251216-163211_ba4e7770.json","deleted_by":"admin"}}
+{"timestamp":"2025-12-16T16:35:47+00:00","action":"login_success","user":"admin","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1"}}
+{"timestamp":"2025-12-16T16:36:02+00:00","action":"contact_deleted","user":"admin","ip":"127.0.0.1","data":{"file":"20251216-163211_6c4b8317.json","deleted_by":"admin"}}
+{"timestamp":"2025-12-16T16:50:26+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"6121569a213ccacaa2df59ff0a3b8281","archived_by":"admin"}}
+{"timestamp":"2025-12-16T18:44:27+00:00","action":"login_failed","user":"anonymous","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/143.0.0.0 Safari\/537.36"}}
+{"timestamp":"2025-12-16T18:44:33+00:00","action":"login_success","user":"admin","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1"}}
+{"timestamp":"2025-12-16T18:44:39+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"feb63661f2c191dde27c20177fc329fa","archived_by":"admin"}}
+{"timestamp":"2025-12-16T18:44:44+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"file":"20251216-182044_416ae816.json","archived_by":"admin"}}
+{"timestamp":"2025-12-16T22:26:38+00:00","action":"login_failed","user":"anonymous","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/143.0.0.0 Safari\/537.36"}}
+{"timestamp":"2025-12-16T22:26:44+00:00","action":"login_success","user":"admin","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1"}}
+{"timestamp":"2025-12-16T22:26:54+00:00","action":"cache_cleared","user":"admin","ip":"127.0.0.1","data":{"files":4}}
+{"timestamp":"2025-12-16T22:27:05+00:00","action":"vehicle_refresh_requested","user":"admin","ip":"127.0.0.1","data":{"count":27}}
+{"timestamp":"2025-12-16T22:29:39+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"file":"20251216-182044_24bb2f3a.json","archived_by":"admin"}}
+{"timestamp":"2025-12-16T22:29:42+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"44fd296553284a379a1bde4c8d8e39cf","archived_by":"admin"}}
+{"timestamp":"2025-12-16T22:29:45+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"a024cae42fd00abf8d3f04a88aa7073b","archived_by":"admin"}}
+{"timestamp":"2025-12-16T22:29:47+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"ef01272e943d3e5abf17a5d5bee5487b","archived_by":"admin"}}
+{"timestamp":"2025-12-16T22:29:49+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"4298b66aa64a0e89479284a79fd1f794","archived_by":"admin"}}
+{"timestamp":"2025-12-16T22:29:51+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"168f2ad350559c9ab44dde150c772444","archived_by":"admin"}}
+{"timestamp":"2025-12-16T22:29:56+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"045a3d99b57821fdcf3d7fdbb72d0989","archived_by":"admin"}}
+{"timestamp":"2025-12-16T22:29:58+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"ef5fba9804874b96d73c7bcdc2fdb376","archived_by":"admin"}}
+{"timestamp":"2025-12-16T22:30:00+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"2b9b711d2cd4700a0c76cf9bf81dc987","archived_by":"admin"}}
+{"timestamp":"2025-12-16T22:30:01+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"85fe0bce38c88a0c40a99414bc151be1","archived_by":"admin"}}
+{"timestamp":"2025-12-16T22:30:02+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"dda228d93cc0039a07a12d4162465e2f","archived_by":"admin"}}
+{"timestamp":"2025-12-16T22:30:03+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"dda228d93cc0039a07a12d4162465e2f","archived_by":"admin"}}
+{"timestamp":"2025-12-16T22:30:04+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"1d095ae279b1c6835e3bbdb4ef8f6b89","archived_by":"admin"}}
+{"timestamp":"2025-12-16T22:30:04+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"1d095ae279b1c6835e3bbdb4ef8f6b89","archived_by":"admin"}}
+{"timestamp":"2025-12-16T22:30:06+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"4005b82f9037cd28c4e71cbef311a774","archived_by":"admin"}}
+{"timestamp":"2025-12-16T22:30:10+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"d748f3ee457c20ba2ed5698ede33cd1d","archived_by":"admin"}}
+{"timestamp":"2025-12-16T22:30:13+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"fddead96eea8a82312c09c4657ca7003","archived_by":"admin"}}
+{"timestamp":"2025-12-16T22:30:18+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"55a52296caf500cd5d04c363fa143b52","archived_by":"admin"}}
+{"timestamp":"2025-12-16T22:30:20+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"5fc3c2d9c42128cdb4127d1c2aa40a2e","archived_by":"admin"}}
+{"timestamp":"2025-12-16T22:30:23+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"452c9da17181e1782db9ede143218e2d","archived_by":"admin"}}
+{"timestamp":"2025-12-16T22:30:26+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"579242cc8af1d48b11abaa683df34d1f","archived_by":"admin"}}
+{"timestamp":"2025-12-16T22:30:29+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"f4e8524b4f548113f147a2148c2ca16c","archived_by":"admin"}}
+{"timestamp":"2025-12-16T22:30:31+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"f7f82b5a77fb4903bdc5a6825c6d2e46","archived_by":"admin"}}
+{"timestamp":"2025-12-16T22:30:33+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"837dd01acf655297cd766b285fab4514","archived_by":"admin"}}
+{"timestamp":"2025-12-16T22:30:35+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"086c5ccb87b2db7dc75deafad6225063","archived_by":"admin"}}
+{"timestamp":"2025-12-16T22:30:37+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"75e60fcb35dafcfe64acf172f4444dc5","archived_by":"admin"}}
+{"timestamp":"2025-12-16T22:30:38+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"a53df67f3c63ae6259a8b94f30e6b7c4","archived_by":"admin"}}
+{"timestamp":"2025-12-16T22:30:39+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"2db8917749e73c3a37b8fd86accb4ae4","archived_by":"admin"}}
+{"timestamp":"2025-12-16T22:30:40+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"d8d6afa1667633196c562ee228caa850","archived_by":"admin"}}
+{"timestamp":"2025-12-16T22:30:42+00:00","action":"contact_archived","user":"admin","ip":"127.0.0.1","data":{"log_id":"a78904a73ad24e071fa048990fd6477a","archived_by":"admin"}}
+{"timestamp":"2025-12-17T03:36:06+01:00","action":"login_success","user":"admin","ip":"2a09:bac3:291b:2464::3a0:4d","data":{"username":"admin","ip":"2a09:bac3:291b:2464::3a0:4d"}}
+{"timestamp":"2025-12-17T05:22:02+01:00","action":"login_success","user":"admin","ip":"87.180.44.104","data":{"username":"admin","ip":"87.180.44.104"}}
+{"timestamp":"2025-12-17T05:22:07+01:00","action":"contact_archived","user":"admin","ip":"87.180.44.104","data":{"file":"20251217-032910_bd3c5cd0.json","archived_by":"admin"}}
+{"timestamp":"2025-12-17T05:22:09+01:00","action":"contact_archived","user":"admin","ip":"87.180.44.104","data":{"file":"20251217-032910_1e573b28.json","archived_by":"admin"}}
+{"timestamp":"2025-12-17T05:22:11+01:00","action":"contact_archived","user":"admin","ip":"87.180.44.104","data":{"log_id":"3f99e8026921b4b36965b1019169bb19","archived_by":"admin"}}
+{"timestamp":"2025-12-17T06:07:15+01:00","action":"login_success","user":"admin","ip":"2a02:26f7:ec60:6601:0:c000:0:2","data":{"username":"admin","ip":"2a02:26f7:ec60:6601:0:c000:0:2"}}
+{"timestamp":"2025-12-17T06:07:28+01:00","action":"contact_archived","user":"admin","ip":"2a02:26f7:ec60:6601:0:c000:0:2","data":{"file":"20251217-032742_4df1c054.json","archived_by":"admin"}}
+{"timestamp":"2025-12-17T06:07:30+01:00","action":"contact_archived","user":"admin","ip":"2a02:26f7:ec60:6601:0:c000:0:2","data":{"file":"20251217-032742_12a77bb5.json","archived_by":"admin"}}
+{"timestamp":"2025-12-17T06:07:35+01:00","action":"contact_archived","user":"admin","ip":"2a02:26f7:ec60:6601:0:c000:0:2","data":{"log_id":"f7d7a41025820c427e91a687fd4615e8","archived_by":"admin"}}
+{"timestamp":"2025-12-17T06:07:37+01:00","action":"contact_archived","user":"admin","ip":"2a02:26f7:ec60:6601:0:c000:0:2","data":{"log_id":"f7d7a41025820c427e91a687fd4615e8","archived_by":"admin"}}
+{"timestamp":"2025-12-17T06:10:55+01:00","action":"contact_archived","user":"admin","ip":"87.180.44.104","data":{"log_id":"0c9a73c23799627ae0213c606a56a068","archived_by":"admin"}}
+{"timestamp":"2025-12-17T16:13:43+01:00","action":"login_success","user":"admin","ip":"91.21.30.155","data":{"username":"admin","ip":"91.21.30.155"}}
+{"timestamp":"2025-12-18T15:37:09+01:00","action":"login_success","user":"admin","ip":"91.21.30.155","data":{"username":"admin","ip":"91.21.30.155"}}
+{"timestamp":"2025-12-19T15:59:26+01:00","action":"login_success","user":"admin","ip":"91.21.30.155","data":{"username":"admin","ip":"91.21.30.155"}}
+{"timestamp":"2025-12-21T06:59:20+01:00","action":"login_success","user":"admin","ip":"2a09:bac2:2919:2482::3a3:2b","data":{"username":"admin","ip":"2a09:bac2:2919:2482::3a3:2b"}}
+{"timestamp":"2025-12-22T15:08:21+01:00","action":"login_success","user":"admin","ip":"91.21.30.155","data":{"username":"admin","ip":"91.21.30.155"}}
+{"timestamp":"2025-12-23T04:02:49+01:00","action":"login_success","user":"admin","ip":"2a09:bac2:291e:18f0::27c:16","data":{"username":"admin","ip":"2a09:bac2:291e:18f0::27c:16"}}
+{"timestamp":"2025-12-23T17:03:17+01:00","action":"login_success","user":"admin","ip":"91.21.30.155","data":{"username":"admin","ip":"91.21.30.155"}}
+{"timestamp":"2025-12-23T19:48:09+01:00","action":"login_success","user":"admin","ip":"87.180.44.104","data":{"username":"admin","ip":"87.180.44.104"}}
+{"timestamp":"2025-12-27T03:23:33+01:00","action":"login_success","user":"admin","ip":"2a02:26f7:ec5c:6601:0:d000:0:e","data":{"username":"admin","ip":"2a02:26f7:ec5c:6601:0:d000:0:e"}}
+{"timestamp":"2025-12-27T17:36:07+01:00","action":"login_success","user":"admin","ip":"2a09:bac3:291e:246e::3a1:35","data":{"username":"admin","ip":"2a09:bac3:291e:246e::3a1:35"}}
+{"timestamp":"2025-12-27T17:36:08+01:00","action":"login_success","user":"admin","ip":"2a09:bac3:291e:246e::3a1:35","data":{"username":"admin","ip":"2a09:bac3:291e:246e::3a1:35"}}
+{"timestamp":"2025-12-29T19:32:08+01:00","action":"login_failed","user":"anonymous","ip":"2003:c3:874b:ef00:a5ce:f244:4791:8e64","data":{"username":"admin","ip":"2003:c3:874b:ef00:a5ce:f244:4791:8e64","user_agent":"Mozilla\/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/143.0.0.0 Safari\/537.36"}}
+{"timestamp":"2025-12-29T19:32:23+01:00","action":"login_failed","user":"anonymous","ip":"2003:c3:874b:ef00:a5ce:f244:4791:8e64","data":{"username":"admin","ip":"2003:c3:874b:ef00:a5ce:f244:4791:8e64","user_agent":"Mozilla\/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/143.0.0.0 Safari\/537.36"}}
+{"timestamp":"2025-12-29T19:32:34+01:00","action":"login_failed","user":"anonymous","ip":"2003:c3:874b:ef00:a5ce:f244:4791:8e64","data":{"username":"admin","ip":"2003:c3:874b:ef00:a5ce:f244:4791:8e64","user_agent":"Mozilla\/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/143.0.0.0 Safari\/537.36"}}
+{"timestamp":"2025-12-29T19:32:45+01:00","action":"login_success","user":"admin","ip":"2a09:bac3:291b:18fa::27d:a3","data":{"username":"admin","ip":"2a09:bac3:291b:18fa::27d:a3"}}
+{"timestamp":"2025-12-29T19:33:03+01:00","action":"login_success","user":"admin","ip":"2003:c3:874b:ef00:a5ce:f244:4791:8e64","data":{"username":"admin","ip":"2003:c3:874b:ef00:a5ce:f244:4791:8e64"}}
+{"timestamp":"2025-12-29T19:33:10+01:00","action":"vehicle_refresh_requested","user":"admin","ip":"2003:c3:874b:ef00:a5ce:f244:4791:8e64","data":{"count":30}}
+{"timestamp":"2025-12-29T19:34:40+01:00","action":"contact_marked_read","user":"admin","ip":"2003:c3:874b:ef00:a5ce:f244:4791:8e64","data":{"file":"20251221-184137_93d4efc9.json"}}
+{"timestamp":"2025-12-29T19:35:25+01:00","action":"logout","user":"anonymous","ip":"2003:c3:874b:ef00:a5ce:f244:4791:8e64","data":[]}
+{"timestamp":"2025-12-30T02:04:35+01:00","action":"login_success","user":"admin","ip":"2a09:bac2:2919:2464::3a0:16","data":{"username":"admin","ip":"2a09:bac2:2919:2464::3a0:16"}}
